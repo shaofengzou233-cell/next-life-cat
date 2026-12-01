@@ -1,0 +1,21 @@
+export const SOURCES={
+ duke:{title:'杜克狐猴中心 · 指猴的生活与觅食',url:'https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye/',scope:'物种生活史及照护观察；学习片段包含人工照护条件下的记录。'},
+ infant:{title:'Feistner & Ashbourne（1994）· 指猴幼体第一年的发育',url:'https://pubmed.ncbi.nlm.nih.gov/7721212/',scope:'一对母女的圈养个案，不是全部野生个体的统一时间表。'},
+ tap:{title:'Erickson（1994）· 敲击扫描与取食',url:'https://karger.com/fpr/article-abstract/62/1-3/125/143774/Tap-Scanning-and-Extractive-Foraging-in-Aye-Ayes',scope:'敲击、空腔线索与取食的研究；声音、波纹和剖面是本作示意。'},
+ acoustic:{title:'指猴敲击觅食的声学研究',url:'https://pmc.ncbi.nlm.nih.gov/articles/PMC3541336/',scope:'感觉与行为研究；游戏音高和余音不是实测声音或定位算法。'},
+ adw:{title:'密歇根大学 Animal Diversity Web · 指猴',url:'https://animaldiversity.org/accounts/Daubentonia_madagascariensis/',scope:'形态、食物、巢居与生活史概述。'},
+ motion:{title:'指猴手指运动与声学观察（2026）',url:'https://www.nature.com/articles/s41598-026-80083-2',scope:'精细运动研究；游戏中的手部图是简化解剖示意。'}
+};
+export const CHAPTERS=[
+ {id:'nest',name:'叶子围成的房间',age:'初生 · 巢内',scene:'nest',kicker:'世界从一个入口开始',intro:'你蜷在枝叶围成的巢里。入口外传来轻响，母亲的轮廓挡住了一小片月光。',prompt:'靠近那一点熟悉的声音。',actions:[['listen','听巢口的声音']],reveal:'叶片动了。母亲回到巢边，你抬起头，靠近她的身体。',science:'指猴幼体在巢中度过生命早期，依赖母亲照料。我们在这里停留几刻，现实中的成长则需要很长时间。',source:'infant',next:'等到第一次出巢'},
+ {id:'branch',name:'第一段夜路',age:'幼年 · 开始出巢',scene:'branch',kicker:'熟悉的身体，陌生的枝条',intro:'母亲沿着树枝向前。巢口已经退到身后，叶片下有细小的空隙，也有可以抓住的粗糙树皮。',prompt:'选一条你愿意靠近的路。',actions:[['follow','沿着母亲走过的枝条'],['trunk','贴着树干慢慢走']],reveal:'你伸出手，抓住下一处支点。停一停，再把身体移过去。母亲仍在不远处。',science:'指猴主要在夜间活动，但并不失去视觉。耳朵、眼睛、手指和身体动作共同参与探索。它也没有一条能缠绕树枝的抓握尾巴。',source:'adw',next:'跟着敲击声走'},
+ {id:'tapping',name:'树干里的回声',age:'幼年 · 跟随母亲觅食',scene:'tapping',kicker:'一棵树，不只是一层树皮',intro:'母亲停在一根枝干旁，细长的手指快速落下。你也伸出手。几处看起来相似的树皮，传回的声音并不一样。',prompt:'轻点树干上的两处位置，比较声音。',actions:[],reveal:'有的位置声音很短，有的位置留下稍长的余响。母亲的耳朵朝向树干，注意力停在其中一处。',science:'指猴会敲击木头，利用声学线索寻找可能的空腔。空腔可能与虫道有关，但“听起来空”并不保证里面一定有食物。',source:'acoustic',next:'看看树皮下面'},
+ {id:'meal',name:'看不见的一餐',age:'幼年 · 牙齿与手指',scene:'meal',kicker:'同一顿饭，需要不同的工具',intro:'刚才那处木头下面，有一条弯曲的通道。表层还挡着它。母亲开始啃开树皮，你凑近看。',prompt:'先打开表层，再看看细手指怎样进入。',actions:[['open','观察树皮被啃开']],reveal:'门齿打开了入口，细长的第三指探进弯曲通道，把里面的幼虫带出来。现在，这顿饭有了形状。',science:'指猴的大门齿适合啃咬，细长、灵活的第三指参与探取。听、咬、探，连接成一次取食；不是一根手指独自完成所有事情。',source:'adw',next:'回到将亮的森林'},
+ {id:'rest',name:'白昼的另一面',age:'渐渐长成 · 天快亮了',scene:'rest',kicker:'夜里的忙碌，在这里停下来',intro:'天空开始变淡。你不再继续找食物，而是靠近一个有枝叶遮蔽的位置。身体可以在这里收拢。',prompt:'这一段生活，你会记住哪一个休息处？',actions:[['fork','枝杈间的巢'],['vine','藤蔓遮住的巢']],reveal:'你钻进入口，把尾巴和身体收进叶片后面。林子开始变亮，巢里仍然安静。',science:'指猴通常白天在枝叶构成的巢中休息，夜间外出。它们可以使用多个巢；本作记住这一个，是为了让你认得这一世的一个具体地方。',source:'adw',next:'进入独立的夜晚'},
+ {id:'alone',name:'这一次，自己寻找',age:'成年 · 独立觅食',scene:'alone',kicker:'你已经认识自己的手',intro:'母亲不在身边了。熟悉的树干仍在；另一侧的枝叶间，也有可以接近的果实。今晚，你自己决定先去哪里。',prompt:'靠近一处，看看那里有什么。',actions:[['wood','去熟悉的树干'],['fruit','看看枝间的果实']],reveal:'夜里的食物不只有一种。你停下、触碰、取食，再继续沿枝条移动。',science:'指猴会吃昆虫幼虫，也取食某些果实、种子等。敲击取食是它独特的能力，但不能把它的一生缩成不停找幼虫。',source:'duke',next:'走向有同类的夜晚'},
+ {id:'meeting',name:'交错的夜路',age:'成年 · 一次相遇',scene:'meeting',kicker:'独自觅食，也有相遇',intro:'树干另一边有一只成年指猴。它停下来，你们之间隔着一小段枝条。原本独自走过的空间，有了另一个身体。',prompt:'给这次相遇留下一点时间。',actions:[['near','停下来，留意对方'],['space','保持一段距离']],reveal:'你们在枝间短暂接近，随后各自移动。往后的时间里，这一世经历了一次繁殖。',science:'指猴常独自觅食，也存在个体之间的接触和繁殖相遇。本章跟随一只雌性个体；这次相遇与后面的繁殖是虚构个体经历，不代表配对终生。',source:'adw',next:'几个季节以后'},
+ {id:'young',name:'另一只小小的手',age:'成年 · 抚育幼体',scene:'young',kicker:'同一种声音，有了新的听者',intro:'巢里多了一个小小的身体。时间过去，幼体第一次跟着你离开入口。你停在树边，它也伸出了手。',prompt:'在树干上敲一小段，让它靠近观察。',actions:[['show','敲一敲身边的树干']],reveal:'幼体靠近，试着触碰同一块树皮。动作还不熟练，它在你身边停留了很久。',science:'母幼之间的接近、食物分享和幼体学习已有观察记录。这里呈现的是跟随与尝试，没有把所有行为都解释成母亲有意识地“上课”。',source:'infant',next:'让岁月继续'},
+ {id:'years',name:'已经熟悉的森林',age:'往后的岁月',scene:'years',kicker:'生活，由这些夜晚组成',intro:'雨来过，也停过。你走过许多枝条，吃过不同的食物，也回到过那处记得的巢。幼体已经有了自己的夜路。',prompt:'再走一次你熟悉的地方。',actions:[['remember','沿着留下的记忆走一遍']],reveal:'巢口、枝条、木头里的余响，依次经过。这片森林对你而言，已经不只是背景。',science:'指猴的门齿会持续生长。它用牙齿啃开坚硬表层，再用细手指探取；看起来特别的身体，在日复一日的取食里各有用途。',source:'duke',next:'走到这一世的最后'},
+ {id:'ending',name:'森林仍有回声',age:'这一世结束',scene:'ending',kicker:'一段生命，留在记录里',intro:'在故事的最后，你回到巢中。这一世在这里结束。叶片外仍有风，林间仍有其他生命正在活动。',prompt:'把经历过的事留在记录里。',actions:[['archive','保存这一世的记录']],reveal:'这一世已经归档。它不能重来，但你可以再次翻看自己经历过的生活。',science:'这是一个虚构个体的生命终点，不是对指猴通常怎样死亡的判断。死亡没有被设为操作惩罚，也没有根据未经核实的疾病或残疾概率抽取。',source:'duke',next:''}
+];
+export const CHOICE_LABELS={follow:'跟随母亲走过的枝条',trunk:'沿树干慢慢移动',fork:'枝杈间的巢',vine:'藤蔓遮住的巢',wood:'独立寻找树干里的食物',fruit:'探索枝间的果实',near:'停下来留意同类',space:'与同类保持距离'};
